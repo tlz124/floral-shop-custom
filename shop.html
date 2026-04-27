@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shop — Petal & Stem</title>
+  <link rel="stylesheet" href="Flowers_3.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="nav-logo">Petal <em>&</em> Stem</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="shop.html" class="nav-link active">Shop</a></li>
+      <li><a href="weddings.html" class="nav-link">Weddings</a></li>
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#delivery" class="nav-link">Delivery</a></li>
+      <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-icon" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close">✕</button>
+    <ul>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="weddings.html">Weddings & Events</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#delivery">Delivery</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="cart.html">Cart (<span id="mobile-cart-count">0</span>)</a></li>
+    </ul>
+  </div>
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- SHOP HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg" style="background-image:url('white_flowers.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="section-label">Online Shop</p>
+      <h1>Fresh arrangements,<br/><em>delivered to your door</em></h1>
+    </div>
+  </section>
+
+  <!-- SHOP MAIN -->
+  <section class="shop-main">
+    <div class="shop-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="shop-sidebar">
+        <div class="sidebar-section">
+          <h4>Category</h4>
+          <label class="filter-check"><input type="checkbox" data-filter="all" checked/> All arrangements</label>
+          <label class="filter-check"><input type="checkbox" data-filter="bouquet"/> Bouquets</label>
+          <label class="filter-check"><input type="checkbox" data-filter="arrangement"/> Arrangements</label>
+          <label class="filter-check"><input type="checkbox" data-filter="seasonal"/> Seasonal</label>
+          <label class="filter-check"><input type="checkbox" data-filter="event"/> Event Florals</label>
+        </div>
+        <div class="sidebar-section">
+          <h4>Price</h4>
+          <label class="filter-check"><input type="radio" name="price" value="all" checked/> Any price</label>
+          <label class="filter-check"><input type="radio" name="price" value="under60"/> Under $60</label>
+          <label class="filter-check"><input type="radio" name="price" value="60to100"/> $60 – $100</label>
+          <label class="filter-check"><input type="radio" name="price" value="over100"/> Over $100</label>
+        </div>
+        <div class="sidebar-section">
+          <h4>Occasion</h4>
+          <label class="filter-check"><input type="checkbox" data-occasion="gift"/> Gift</label>
+          <label class="filter-check"><input type="checkbox" data-occasion="home"/> Home décor</label>
+          <label class="filter-check"><input type="checkbox" data-occasion="wedding"/> Wedding</label>
+          <label class="filter-check"><input type="checkbox" data-occasion="sympathy"/> Sympathy</label>
+        </div>
+      </aside>
+
+      <!-- PRODUCT GRID -->
+      <div class="shop-content">
+        <div class="shop-toolbar">
+          <p class="shop-count" id="shop-count">Showing all 9 arrangements</p>
+          <select class="sort-select" id="sort-select">
+            <option value="default">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="name">Name A–Z</option>
+          </select>
+        </div>
+
+        <div class="shop-grid" id="shop-grid">
+
+          <div class="product-card" data-id="1" data-name="Garden Box" data-price="65" data-img="blue_flowers.jpg" data-cat="arrangement" data-occasion="gift home">
+            <div class="product-img-wrap">
+              <img src="blue_flowers.jpg" alt="Garden Box"/>
+              <span class="product-badge">Bestseller</span>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="1" data-name="Garden Box" data-price="65" data-img="blue_flowers.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Garden Box</h3>
+              <p>Blue hydrangea, white roses & eucalyptus in a rustic wooden box</p>
+              <div class="product-footer"><span class="price">$65</span><button class="add-btn" data-id="1" data-name="Garden Box" data-price="65" data-img="blue_flowers.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="2" data-name="Wildflower Bouquet" data-price="55" data-img="fruit_flower_bouquet.jpg" data-cat="bouquet" data-occasion="gift home">
+            <div class="product-img-wrap">
+              <img src="fruit_flower_bouquet.jpg" alt="Wildflower Bouquet"/>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="2" data-name="Wildflower Bouquet" data-price="55" data-img="fruit_flower_bouquet.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Wildflower Bouquet</h3>
+              <p>A lush seasonal mix of roses, ranunculus, and garden herbs</p>
+              <div class="product-footer"><span class="price">$55</span><button class="add-btn" data-id="2" data-name="Wildflower Bouquet" data-price="55" data-img="fruit_flower_bouquet.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="3" data-name="Harvest Vase" data-price="70" data-img="orange_flowers.jpg" data-cat="seasonal" data-occasion="home gift">
+            <div class="product-img-wrap">
+              <img src="orange_flowers.jpg" alt="Harvest Vase"/>
+              <span class="product-badge seasonal">Seasonal</span>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="3" data-name="Harvest Vase" data-price="70" data-img="orange_flowers.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Harvest Vase</h3>
+              <p>Orange roses, snapdragons & tulips in a glass vase with twine</p>
+              <div class="product-footer"><span class="price">$70</span><button class="add-btn" data-id="3" data-name="Harvest Vase" data-price="70" data-img="orange_flowers.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="4" data-name="Garden Blooms" data-price="40" data-img="pink_flower.jpg" data-cat="bouquet" data-occasion="gift">
+            <div class="product-img-wrap">
+              <img src="pink_flower.jpg" alt="Garden Blooms"/>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="4" data-name="Garden Blooms" data-price="40" data-img="pink_flower.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Garden Blooms</h3>
+              <p>Fresh-cut bougainvillea and seasonal garden flowers in kraft paper</p>
+              <div class="product-footer"><span class="price">$40</span><button class="add-btn" data-id="4" data-name="Garden Blooms" data-price="40" data-img="pink_flower.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="5" data-name="Wedding Florals" data-price="350" data-img="purple_flower_arrangements.jpg" data-cat="event" data-occasion="wedding">
+            <div class="product-img-wrap">
+              <img src="purple_flower_arrangements.jpg" alt="Wedding Florals"/>
+              <span class="product-badge new">Custom Quote</span>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="5" data-name="Wedding Florals" data-price="350" data-img="purple_flower_arrangements.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Wedding Florals</h3>
+              <p>Full event floral packages — bridal bouquets, centerpieces, altar arrangements</p>
+              <div class="product-footer"><span class="price">From $350</span><button class="add-btn" data-id="5" data-name="Wedding Florals" data-price="350" data-img="purple_flower_arrangements.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="6" data-name="Statement Piece" data-price="120" data-img="purple_flowers.jpg" data-cat="arrangement" data-occasion="home">
+            <div class="product-img-wrap">
+              <img src="purple_flowers.jpg" alt="Statement Piece"/>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="6" data-name="Statement Piece" data-price="120" data-img="purple_flowers.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Statement Piece</h3>
+              <p>Dramatic mixed arrangement in a dark urn with trailing greenery</p>
+              <div class="product-footer"><span class="price">$120</span><button class="add-btn" data-id="6" data-name="Statement Piece" data-price="120" data-img="purple_flowers.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="7" data-name="White Rose Bunch" data-price="85" data-img="white_and_peach_flowers.jpg" data-cat="bouquet" data-occasion="gift wedding sympathy">
+            <div class="product-img-wrap">
+              <img src="white_and_peach_flowers.jpg" alt="White Rose Bunch"/>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="7" data-name="White Rose Bunch" data-price="85" data-img="white_and_peach_flowers.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>White Rose Bunch</h3>
+              <p>Cream and peach roses with winterberry — elegant and timeless</p>
+              <div class="product-footer"><span class="price">$85</span><button class="add-btn" data-id="7" data-name="White Rose Bunch" data-price="85" data-img="white_and_peach_flowers.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="8" data-name="Wrapped Lily Bouquet" data-price="60" data-img="white_flowers.jpg" data-cat="bouquet" data-occasion="gift sympathy">
+            <div class="product-img-wrap">
+              <img src="white_flowers.jpg" alt="Wrapped Lily Bouquet"/>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="8" data-name="Wrapped Lily Bouquet" data-price="60" data-img="white_flowers.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Wrapped Lily Bouquet</h3>
+              <p>Pink lilies and baby's breath, wrapped in tissue paper — perfect as a gift</p>
+              <div class="product-footer"><span class="price">$60</span><button class="add-btn" data-id="8" data-name="Wrapped Lily Bouquet" data-price="60" data-img="white_flowers.jpg">+</button></div>
+            </div>
+          </div>
+
+          <div class="product-card" data-id="9" data-name="Studio Mums" data-price="38" data-img="yellow_flowers.jpg" data-cat="seasonal" data-occasion="home gift">
+            <div class="product-img-wrap">
+              <img src="yellow_flowers.jpg" alt="Studio Mums"/>
+              <span class="product-badge seasonal">Seasonal</span>
+              <div class="product-overlay">
+                <button class="quick-add" data-id="9" data-name="Studio Mums" data-price="38" data-img="yellow_flowers.jpg">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <h3>Studio Mums</h3>
+              <p>Yellow chrysanthemums in a ceramic pot — bright, cheerful, long-lasting</p>
+              <div class="product-footer"><span class="price">$38</span><button class="add-btn" data-id="9" data-name="Studio Mums" data-price="38" data-img="yellow_flowers.jpg">+</button></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><p class="footer-logo">Petal <em>&</em> Stem</p><p>Hand-crafted florals, Tucson AZ<br/>Est. 2009</p></div>
+      <div class="footer-nav"><strong>Shop</strong><a href="shop.html">All Arrangements</a><a href="cart.html">Your Cart</a></div>
+      <div class="footer-nav"><strong>Studio</strong><a href="weddings.html">Weddings & Events</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div>
+      <div class="footer-nav"><strong>Hours</strong><span>Mon–Fri · 9am–6pm</span><span>Saturday · 9am–4pm</span><a href="tel:+15205550192">(520) 555-0192</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Petal & Stem · Site by <a href="https://flechawebdesign.com" target="_blank" rel="noopener">Flecha Web Design</a></p></div>
+  </footer>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header"><h3>Your Cart</h3><button class="drawer-close" id="drawer-close">✕</button></div>
+    <div class="drawer-items" id="drawer-items"><p class="drawer-empty">Your cart is empty.</p></div>
+    <div class="drawer-footer" id="drawer-footer" style="display:none">
+      <div class="drawer-total"><span>Total</span><span id="drawer-total-amt">$0</span></div>
+      <a href="cart.html" class="btn-gold" style="display:block;text-align:center;width:100%">Checkout →</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="Flowers_3.js"></script>
+</body>
+</html>

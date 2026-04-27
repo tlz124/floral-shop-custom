@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weddings & Events — Petal & Stem</title>
+  <link rel="stylesheet" href="Flowers_3.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="nav-logo">Petal <em>&</em> Stem</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="shop.html" class="nav-link">Shop</a></li>
+      <li><a href="weddings.html" class="nav-link active">Weddings</a></li>
+      <li><a href="index.html#about" class="nav-link">About</a></li>
+      <li><a href="index.html#delivery" class="nav-link">Delivery</a></li>
+      <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-icon" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close">✕</button>
+    <ul>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="weddings.html">Weddings & Events</a></li>
+      <li><a href="index.html#about">About</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+      <li><a href="cart.html">Cart</a></li>
+    </ul>
+  </div>
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- WEDDINGS HERO -->
+  <section class="page-hero tall">
+    <div class="page-hero-bg" style="background-image:url('purple_flower_arrangements.jpg')"></div>
+    <div class="page-hero-overlay"></div>
+    <div class="page-hero-content">
+      <p class="section-label">Weddings & Events</p>
+      <h1>Your story,<br/><em>told in flowers</em></h1>
+      <p>Full-service wedding florals — from intimate garden ceremonies to grand ballroom receptions.</p>
+      <a href="#wedding-form" class="btn-gold">Request a Consultation</a>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="w-intro">
+    <div class="w-intro-inner">
+      <div class="w-intro-text">
+        <p class="section-label">Our Approach</p>
+        <h2>Every wedding is<br/>a collaboration</h2>
+        <p>We don't work from a catalog. Every wedding floral package starts with a conversation about your vision, your venue, and the feeling you want your guests to carry with them.</p>
+        <p>Maria and her team have designed florals for over 200 weddings — from desert ceremonies under Saguaro skies to elegantly appointed reception halls. We know how to make flowers feel like they belong to your day, not someone else's.</p>
+      </div>
+      <div class="w-intro-img">
+        <img src="purple_flowers.jpg" alt="Lush wedding arrangement on mantle"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="w-services">
+    <div class="w-services-inner">
+      <div class="section-header centered">
+        <p class="section-label">What We Offer</p>
+        <h2>Full-service wedding florals</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-img"><img src="fruit_flower_bouquet.jpg" alt="Bridal bouquet"/></div>
+          <h3>Bridal Bouquets</h3>
+          <p>Hand-tied bridal and bridesmaid bouquets crafted from your chosen blooms, designed to complement your gown and color palette.</p>
+          <span class="service-price">From $180</span>
+        </div>
+        <div class="service-card">
+          <div class="service-img"><img src="blue_flowers.jpg" alt="Centerpieces"/></div>
+          <h3>Centerpieces</h3>
+          <p>Low garden-style arrangements or tall dramatic pieces — designed to create atmosphere at every table.</p>
+          <span class="service-price">From $95 per table</span>
+        </div>
+        <div class="service-card">
+          <div class="service-img"><img src="purple_flower_arrangements.jpg" alt="Altar florals"/></div>
+          <h3>Ceremony Florals</h3>
+          <p>Altar arrangements, aisle petals, arch florals, and ceremony backdrop design — the pieces your guests see first.</p>
+          <span class="service-price">From $350</span>
+        </div>
+        <div class="service-card">
+          <div class="service-img"><img src="orange_flowers.jpg" alt="Personal florals"/></div>
+          <h3>Personal Florals</h3>
+          <p>Boutonnieres, corsages, flower crowns, and hair pieces for the full wedding party.</p>
+          <span class="service-price">From $25 each</span>
+        </div>
+        <div class="service-card">
+          <div class="service-img"><img src="white_and_peach_flowers.jpg" alt="Reception décor"/></div>
+          <h3>Reception Décor</h3>
+          <p>Full reception florals — welcome arrangements, bar flowers, cake florals, sweetheart table, and guest table centerpieces.</p>
+          <span class="service-price">Custom quote</span>
+        </div>
+        <div class="service-card">
+          <div class="service-img"><img src="pink_flowers.jpg" alt="Full package"/></div>
+          <h3>Full Package</h3>
+          <p>Everything from bridal party florals to ceremony and reception — one team, one vision, one invoice.</p>
+          <span class="service-price">Custom quote</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="w-gallery">
+    <div class="w-gallery-inner">
+      <div class="section-header centered">
+        <p class="section-label">Past Weddings</p>
+        <h2>A few of our favorites</h2>
+      </div>
+      <div class="w-gallery-grid">
+        <div class="w-gallery-item"><img src="purple_flower_arrangements.jpg" alt="Wedding florals"/><div class="wg-label">Desert Garden · Oct 2024</div></div>
+        <div class="w-gallery-item"><img src="purple_flowers.jpg" alt="Statement arrangement"/><div class="wg-label">Hacienda Reception · Aug 2024</div></div>
+        <div class="w-gallery-item"><img src="fruit_flower_bouquet.jpg" alt="Bridal bouquet"/><div class="wg-label">Wildflower Ceremony · June 2024</div></div>
+        <div class="w-gallery-item"><img src="white_and_peach_flowers.jpg" alt="White roses"/><div class="wg-label">Elegant Ballroom · May 2024</div></div>
+        <div class="w-gallery-item"><img src="orange_flowers.jpg" alt="Harvest arrangement"/><div class="wg-label">Autumn Estate · Sept 2024</div></div>
+        <div class="w-gallery-item"><img src="blue_flowers.jpg" alt="Garden box"/><div class="wg-label">Garden Party · July 2024</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIAL -->
+  <section class="w-testimonial">
+    <div class="w-testimonial-inner">
+      <div class="wt-stars">★★★★★</div>
+      <blockquote>"Maria and her team transformed our venue into something out of a dream. The altar arrangement drew gasps from every single guest. We can't imagine our wedding without Petal & Stem."</blockquote>
+      <cite>— Sofia & Rafael R., October 2024</cite>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section class="w-process">
+    <div class="w-process-inner">
+      <div class="section-header centered">
+        <p class="section-label">How It Works</p>
+        <h2>From consultation to ceremony</h2>
+      </div>
+      <div class="process-steps">
+        <div class="p-step"><span class="p-num">01</span><h4>Consultation</h4><p>A 45-minute conversation about your vision, venue, and budget. In-person or virtual.</p></div>
+        <div class="p-arrow">→</div>
+        <div class="p-step"><span class="p-num">02</span><h4>Custom Proposal</h4><p>We send a detailed proposal with itemized pricing within 3 business days. No surprises.</p></div>
+        <div class="p-arrow">→</div>
+        <div class="p-step"><span class="p-num">03</span><h4>Design & Source</h4><p>Once approved, we secure your flowers and create a design plan. We source locally when the season allows.</p></div>
+        <div class="p-arrow">→</div>
+        <div class="p-step"><span class="p-num">04</span><h4>Your Wedding Day</h4><p>We handle delivery and setup. You walk in and everything is ready — exactly as planned.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONSULTATION FORM -->
+  <section class="w-form" id="wedding-form">
+    <div class="w-form-inner">
+      <div class="w-form-text">
+        <p class="section-label">Get Started</p>
+        <h2>Request a<br/>consultation</h2>
+        <p>Tell us a little about your wedding and we'll reach out to schedule your free consultation. We book up fast — especially for spring and fall dates.</p>
+      </div>
+      <form class="contact-form" id="wedding-form-el" novalidate>
+        <div class="form-row">
+          <div class="form-group"><label>Your Name</label><input type="text" id="w-name" placeholder="Full name" required/></div>
+          <div class="form-group"><label>Email</label><input type="email" id="w-email" placeholder="your@email.com" required/></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone</label><input type="tel" id="w-phone" placeholder="(555) 000-0000"/></div>
+          <div class="form-group"><label>Wedding Date</label><input type="date" id="w-date"/></div>
+        </div>
+        <div class="form-group"><label>Venue / Location</label><input type="text" id="w-venue" placeholder="Venue name or city"/></div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Estimated Guest Count</label>
+            <select id="w-guests">
+              <option value="">Select...</option>
+              <option>Under 50</option>
+              <option>50–100</option>
+              <option>100–200</option>
+              <option>200+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Budget Range</label>
+            <select id="w-budget">
+              <option value="">Select...</option>
+              <option>$500–$1,500</option>
+              <option>$1,500–$3,000</option>
+              <option>$3,000–$6,000</option>
+              <option>$6,000+</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group"><label>Tell us about your vision</label><textarea id="w-message" rows="4" placeholder="Colors, style, specific flowers, inspiration images — anything helps..."></textarea></div>
+        <button type="submit" class="btn-submit">Request Consultation →</button>
+        <p class="form-success" id="w-form-success">Thank you! We'll reach out within two business days to schedule your consultation.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><p class="footer-logo">Petal <em>&</em> Stem</p><p>Hand-crafted florals, Tucson AZ<br/>Est. 2009</p></div>
+      <div class="footer-nav"><strong>Shop</strong><a href="shop.html">All Arrangements</a><a href="cart.html">Your Cart</a></div>
+      <div class="footer-nav"><strong>Studio</strong><a href="weddings.html">Weddings & Events</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></div>
+      <div class="footer-nav"><strong>Hours</strong><span>Mon–Fri · 9am–6pm</span><span>Saturday · 9am–4pm</span><a href="tel:+15205550192">(520) 555-0192</a></div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 Petal & Stem · Site by <a href="https://flechawebdesign.com" target="_blank" rel="noopener">Flecha Web Design</a></p></div>
+  </footer>
+
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header"><h3>Your Cart</h3><button class="drawer-close" id="drawer-close">✕</button></div>
+    <div class="drawer-items" id="drawer-items"><p class="drawer-empty">Your cart is empty.</p></div>
+    <div class="drawer-footer" id="drawer-footer" style="display:none">
+      <div class="drawer-total"><span>Total</span><span id="drawer-total-amt">$0</span></div>
+      <a href="cart.html" class="btn-gold" style="display:block;text-align:center;width:100%">Checkout →</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <div class="toast" id="toast"></div>
+
+  <script src="Flowers_3.js"></script>
+  <script>
+    // Wedding form
+    document.getElementById('wedding-form-el').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('.btn-submit');
+      btn.textContent = 'Sending…'; btn.disabled = true;
+      setTimeout(() => {
+        this.reset(); btn.textContent = 'Request Consultation →'; btn.disabled = false;
+        document.getElementById('w-form-success').classList.add('visible');
+        setTimeout(() => document.getElementById('w-form-success').classList.remove('visible'), 5000);
+      }, 900);
+    });
+  </script>
+</body>
+</html>

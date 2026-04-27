@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Petal & Stem — Tucson's premier floral studio. Shop arrangements online, book wedding florals, and get same-day delivery."/>
+  <title>Petal & Stem — Floral Studio</title>
+  <link rel="stylesheet" href="Flowers_3.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="index3.html" class="nav-logo">Petal <em>&</em> Stem</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="shop.html" class="nav-link">Shop</a></li>
+      <li><a href="weddings.html" class="nav-link">Weddings</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#delivery" class="nav-link">Delivery</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-icon" id="cart-btn" aria-label="Shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobile-menu">
+    <button class="mobile-close" id="mobile-close">✕</button>
+    <ul>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="weddings.html">Weddings & Events</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#delivery">Delivery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="cart.html">Cart (<span id="mobile-cart-count">0</span>)</a></li>
+    </ul>
+  </div>
+  <div class="mobile-overlay" id="mobile-overlay"></div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg" style="background-image:url('pink_flowers.jpg')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Tucson · Est. 2009</p>
+      <h1>Flowers for every<br/><em>moment that matters</em></h1>
+      <p class="hero-sub">Shop arrangements online. Book wedding florals. Same-day delivery throughout Tucson.</p>
+      <div class="hero-ctas">
+        <a href="shop.html" class="btn-gold">Shop Now</a>
+        <a href="weddings.html" class="btn-outline">Wedding Florals</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 5v3h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        <span>Same-day delivery</span>
+      </div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Secure checkout</span>
+      </div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+        <span>Satisfaction guaranteed</span>
+      </div>
+      <div class="trust-sep">·</div>
+      <div class="trust-item">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+        <span>Locally grown stems</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="featured" id="featured">
+    <div class="section-header">
+      <p class="section-label">Online Shop</p>
+      <h2>Featured arrangements</h2>
+    </div>
+    <div class="featured-grid">
+      <div class="product-card" data-id="1" data-name="Garden Box" data-price="65" data-img="blue_flowers.jpg">
+        <div class="product-img-wrap">
+          <img src="blue_flowers.jpg" alt="Garden Box arrangement"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="1" data-name="Garden Box" data-price="65" data-img="blue_flowers.jpg">Add to Cart</button>
+            <a href="shop.html" class="quick-view">View All →</a>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Garden Box</h3>
+          <p>Blue hydrangea, white roses & eucalyptus</p>
+          <div class="product-footer">
+            <span class="price">$65</span>
+            <button class="add-btn" data-id="1" data-name="Garden Box" data-price="65" data-img="blue_flowers.jpg">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-id="2" data-name="Wildflower Bouquet" data-price="55" data-img="fruit_flower_bouquet.jpg">
+        <div class="product-img-wrap">
+          <img src="fruit_flower_bouquet.jpg" alt="Wildflower bouquet"/>
+          <span class="product-badge">Bestseller</span>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="2" data-name="Wildflower Bouquet" data-price="55" data-img="fruit_flower_bouquet.jpg">Add to Cart</button>
+            <a href="shop.html" class="quick-view">View All →</a>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Wildflower Bouquet</h3>
+          <p>Seasonal blooms — changes with the harvest</p>
+          <div class="product-footer">
+            <span class="price">$55</span>
+            <button class="add-btn" data-id="2" data-name="Wildflower Bouquet" data-price="55" data-img="fruit_flower_bouquet.jpg">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-id="3" data-name="Harvest Vase" data-price="70" data-img="orange_flowers.jpg">
+        <div class="product-img-wrap">
+          <img src="orange_flowers.jpg" alt="Harvest vase"/>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="3" data-name="Harvest Vase" data-price="70" data-img="orange_flowers.jpg">Add to Cart</button>
+            <a href="shop.html" class="quick-view">View All →</a>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Harvest Vase</h3>
+          <p>Orange roses, snapdragons & tulips</p>
+          <div class="product-footer">
+            <span class="price">$70</span>
+            <button class="add-btn" data-id="3" data-name="Harvest Vase" data-price="70" data-img="orange_flowers.jpg">+</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card" data-id="6" data-name="Statement Piece" data-price="120" data-img="purple_flowers.jpg">
+        <div class="product-img-wrap">
+          <img src="purple_flowers.jpg" alt="Statement piece"/>
+          <span class="product-badge new">New</span>
+          <div class="product-overlay">
+            <button class="quick-add" data-id="6" data-name="Statement Piece" data-price="120" data-img="purple_flowers.jpg">Add to Cart</button>
+            <a href="shop.html" class="quick-view">View All →</a>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Statement Piece</h3>
+          <p>Dramatic mixed arrangement in a dark urn</p>
+          <div class="product-footer">
+            <span class="price">$120</span>
+            <button class="add-btn" data-id="6" data-name="Statement Piece" data-price="120" data-img="purple_flowers.jpg">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="featured-cta">
+      <a href="shop.html" class="btn-gold">View Full Shop →</a>
+    </div>
+  </section>
+
+  <!-- WEDDINGS BANNER -->
+  <section class="weddings-banner">
+    <div class="wb-bg" style="background-image:url('purple_flower_arrangements.jpg')"></div>
+    <div class="wb-overlay"></div>
+    <div class="wb-content">
+      <p class="section-label">Weddings & Events</p>
+      <h2>Your wedding.<br/><em>Unforgettable.</em></h2>
+      <p>Full-service event florals — from intimate ceremonies to grand receptions. Custom packages, consultation included.</p>
+      <a href="weddings.html" class="btn-gold">Explore Wedding Florals</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-inner">
+      <div class="about-imgs">
+        <img src="row_of_flowers.jpg" alt="Flower greenhouse" class="about-img-1"/>
+        <img src="white_and_peach_flowers.jpg" alt="White and peach roses" class="about-img-2"/>
+      </div>
+      <div class="about-text">
+        <p class="section-label">Our Story</p>
+        <h2>Rooted in Tucson<br/>since 2009</h2>
+        <p>Maria Delgado founded Petal & Stem from a corner stall at the Tucson Farmers Market. Fifteen years later, the studio is one of the city's most trusted names in custom florals — known for arrangements that feel wild, alive, and deeply intentional.</p>
+        <p>Every stem is sourced locally when the season allows. Every arrangement is made by hand, same day. And now, every arrangement can be ordered and paid for right here — delivered to your door or ready at the studio.</p>
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Years</span></div>
+          <div class="stat"><span class="stat-num">2,400+</span><span class="stat-label">Orders delivered</span></div>
+          <div class="stat"><span class="stat-num">Local</span><span class="stat-label">Sourced stems</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <div class="testimonials-inner">
+      <div class="t-header">
+        <p class="section-label">Reviews</p>
+        <h2>4.9 ★ across 127 reviews</h2>
+      </div>
+      <div class="t-track" id="t-track">
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <blockquote>"The wedding florals were absolutely breathtaking. Every single guest stopped to admire the altar arrangement."</blockquote>
+          <cite>Sofia R. · Wedding, Oct 2024</cite>
+        </div>
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <blockquote>"Ordered online at 9am, delivered by noon. The arrangement was even more beautiful in person than the photo."</blockquote>
+          <cite>James M. · Regular customer</cite>
+        </div>
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <blockquote>"Checkout was so easy. Picked my arrangement, paid, picked a delivery window. Flowers arrived perfectly wrapped."</blockquote>
+          <cite>Teresa L. · Gift delivery</cite>
+        </div>
+        <div class="t-card">
+          <div class="t-stars">★★★★☆</div>
+          <blockquote>"The Statement Piece has been on my dining table for 12 days and it still looks incredible. Worth every cent."</blockquote>
+          <cite>David K. · In-store pickup</cite>
+        </div>
+        <div class="t-card">
+          <div class="t-stars">★★★★★</div>
+          <blockquote>"Being able to order and pay online is a game changer. No phone calls, no back and forth. Just beautiful flowers."</blockquote>
+          <cite>Amanda L. · Corporate events</cite>
+        </div>
+      </div>
+      <div class="t-nav">
+        <button class="t-prev" id="t-prev" aria-label="Previous">←</button>
+        <button class="t-next" id="t-next" aria-label="Next">→</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- DELIVERY -->
+  <section class="delivery" id="delivery">
+    <div class="delivery-inner">
+      <div class="delivery-text">
+        <p class="section-label">Delivery</p>
+        <h2>Order online.<br/>We'll handle the rest.</h2>
+        <p>Select your arrangement, choose a delivery window at checkout, and we'll bring your flowers to your door. No phone calls needed.</p>
+        <div class="zones">
+          <div class="zone"><span class="zone-dot z1"></span><div><strong>Zone 1 — Downtown & Midtown</strong><span>$8 · Mon–Sat, 10am–4pm</span></div></div>
+          <div class="zone"><span class="zone-dot z2"></span><div><strong>Zone 2 — East & Northwest Tucson</strong><span>$14 · Tue, Thu, Sat, 11am–3pm</span></div></div>
+          <div class="zone"><span class="zone-dot z3"></span><div><strong>Zone 3 — Marana & Sahuarita</strong><span>$22 · Saturday only, 10am–1pm</span></div></div>
+        </div>
+        <a href="shop.html" class="btn-gold">Shop & Schedule Delivery →</a>
+      </div>
+      <div class="delivery-map">
+        <iframe title="Petal &amp; Stem location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3374.4!2d-110.9747!3d32.2226!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86d671aa0000001%3A0x0!2zMzLCsDEzJzIxLjQiTiAxMTDCsDU4JzI5LjAiVw!5e0!3m2!1sen!2sus!4v1680000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <p class="section-label">Get in Touch</p>
+        <h2>Questions?<br/>We're here.</h2>
+        <p>For custom orders, event inquiries, or anything else — send us a message and we'll respond within one business day.</p>
+        <a href="tel:+15205550192" class="contact-phone">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .18h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
+          (520) 555-0192
+        </a>
+        <div class="contact-hours">
+          <p>Mon–Fri · 9am–6pm</p>
+          <p>Saturday · 9am–4pm</p>
+          <p>412 Elm Street, Tucson AZ 85701</p>
+        </div>
+        <div class="social-row">
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://pinterest.com" target="_blank" rel="noopener" aria-label="Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.28-5.43 1.28-5.43s-.33-.65-.33-1.62c0-1.52.88-2.65 1.98-2.65.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.6 1.97 1.92 0 3.4-2.02 3.4-4.95 0-2.59-1.86-4.4-4.52-4.4-3.08 0-4.89 2.31-4.89 4.7 0 .93.36 1.93.8 2.47a.32.32 0 01.07.31c-.08.34-.27 1.09-.3 1.24-.05.2-.17.24-.38.15-1.42-.66-2.3-2.75-2.3-4.42 0-3.6 2.61-6.9 7.53-6.9 3.95 0 7.02 2.82 7.02 6.57 0 3.92-2.47 7.07-5.9 7.07-1.15 0-2.24-.6-2.61-1.3l-.71 2.65c-.26.99-.95 2.23-1.41 2.98A10 10 0 0022 12c0-5.52-4.48-10-10-10z"/></svg>
+          </a>
+        </div>
+      </div>
+      <form class="contact-form" id="contact-form" novalidate>
+        <div class="form-row">
+          <div class="form-group"><label>Name</label><input type="text" id="c-name" placeholder="Your name" required/></div>
+          <div class="form-group"><label>Email</label><input type="email" id="c-email" placeholder="your@email.com" required/></div>
+        </div>
+        <div class="form-group"><label>Phone</label><input type="tel" id="c-phone" placeholder="(555) 000-0000"/></div>
+        <div class="form-group">
+          <label>Subject</label>
+          <select id="c-subject">
+            <option value="">Select a topic...</option>
+            <option>General inquiry</option>
+            <option>Custom order</option>
+            <option>Wedding / event florals</option>
+            <option>Delivery question</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Message</label><textarea id="c-message" rows="4" placeholder="How can we help?" required></textarea></div>
+        <button type="submit" class="btn-submit">Send Message →</button>
+        <p class="form-success" id="form-success">Thank you! We'll be in touch within one business day.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">Petal <em>&</em> Stem</p>
+        <p>Hand-crafted florals, Tucson AZ<br/>Est. 2009</p>
+      </div>
+      <div class="footer-nav">
+        <strong>Shop</strong>
+        <a href="shop.html">All Arrangements</a>
+        <a href="shop.html">Bouquets</a>
+        <a href="shop.html">Seasonal</a>
+        <a href="cart.html">Your Cart</a>
+      </div>
+      <div class="footer-nav">
+        <strong>Studio</strong>
+        <a href="weddings.html">Weddings & Events</a>
+        <a href="#about">About</a>
+        <a href="#delivery">Delivery Info</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-nav">
+        <strong>Hours</strong>
+        <span>Mon–Fri · 9am–6pm</span>
+        <span>Saturday · 9am–4pm</span>
+        <span>Sunday · Closed</span>
+        <a href="tel:+15205550192">(520) 555-0192</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Petal & Stem Floral Studio · 412 Elm Street, Tucson AZ</p>
+      <p>Site by <a href="https://flechawebdesign.com" target="_blank" rel="noopener">Flecha Web Design</a></p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="drawer-header">
+      <h3>Your Cart</h3>
+      <button class="drawer-close" id="drawer-close">✕</button>
+    </div>
+    <div class="drawer-items" id="drawer-items">
+      <p class="drawer-empty">Your cart is empty.</p>
+    </div>
+    <div class="drawer-footer" id="drawer-footer" style="display:none">
+      <div class="drawer-total"><span>Total</span><span id="drawer-total-amt">$0</span></div>
+      <a href="cart.html" class="btn-gold" style="display:block;text-align:center;width:100%">Checkout →</a>
+    </div>
+  </div>
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="Flowers_3.js"></script>
+</body>
+</html>

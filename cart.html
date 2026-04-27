@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout — Petal & Stem</title>
+  <link rel="stylesheet" href="Flowers_3.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,400;0,500;1,400;1,500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body class="checkout-page">
+
+  <nav class="navbar scrolled" id="navbar">
+    <a href="index.html" class="nav-logo">Petal <em>&</em> Stem</a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="shop.html" class="nav-link">← Continue Shopping</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="cart.html" class="cart-icon" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <span class="cart-count" id="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+
+  <main class="checkout-main">
+
+    <!-- EMPTY STATE -->
+    <div class="cart-empty" id="cart-empty" style="display:none">
+      <div class="empty-inner">
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold-dim)"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <h2>Your cart is empty</h2>
+        <p>Browse our arrangements and add something beautiful.</p>
+        <a href="shop.html" class="btn-gold">Shop Now →</a>
+      </div>
+    </div>
+
+    <!-- CHECKOUT LAYOUT -->
+    <div class="checkout-layout" id="checkout-layout">
+
+      <!-- LEFT: FORM -->
+      <div class="checkout-left">
+
+        <!-- STEP INDICATOR -->
+        <div class="checkout-steps">
+          <div class="c-step active" id="step-ind-1"><span>1</span> Delivery</div>
+          <div class="c-step-line"></div>
+          <div class="c-step" id="step-ind-2"><span>2</span> Payment</div>
+          <div class="c-step-line"></div>
+          <div class="c-step" id="step-ind-3"><span>3</span> Confirm</div>
+        </div>
+
+        <!-- STEP 1: DELIVERY -->
+        <div class="checkout-step" id="step-1">
+          <h2>Delivery details</h2>
+
+          <div class="delivery-toggle">
+            <button class="dtoggle active" id="toggle-delivery" data-type="delivery">Home Delivery</button>
+            <button class="dtoggle" id="toggle-pickup" data-type="pickup">In-Store Pickup</button>
+          </div>
+
+          <div id="delivery-fields">
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" id="first-name" placeholder="Maria" required/></div>
+              <div class="form-group"><label>Last Name</label><input type="text" id="last-name" placeholder="Delgado" required/></div>
+            </div>
+            <div class="form-group"><label>Email</label><input type="email" id="d-email" placeholder="maria@email.com" required/></div>
+            <div class="form-group"><label>Phone</label><input type="tel" id="d-phone" placeholder="(520) 000-0000" required/></div>
+            <div class="form-group"><label>Delivery Address</label><input type="text" id="d-address" placeholder="123 Main Street" required/></div>
+            <div class="form-row">
+              <div class="form-group"><label>City</label><input type="text" id="d-city" placeholder="Tucson" required/></div>
+              <div class="form-group"><label>ZIP Code</label><input type="text" id="d-zip" placeholder="85701" required/></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Delivery Date</label>
+                <input type="date" id="d-date" required/>
+              </div>
+              <div class="form-group">
+                <label>Delivery Window</label>
+                <select id="d-window" required>
+                  <option value="">Select a window...</option>
+                  <option>10:00 am – 12:00 pm</option>
+                  <option>12:00 pm – 2:00 pm</option>
+                  <option>2:00 pm – 4:00 pm</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group"><label>Gift Message (optional)</label><textarea id="d-message" rows="2" placeholder="Add a note to include with your arrangement..."></textarea></div>
+          </div>
+
+          <div id="pickup-fields" style="display:none">
+            <div class="form-row">
+              <div class="form-group"><label>First Name</label><input type="text" id="p-first" placeholder="Maria"/></div>
+              <div class="form-group"><label>Last Name</label><input type="text" id="p-last" placeholder="Delgado"/></div>
+            </div>
+            <div class="form-group"><label>Email</label><input type="email" id="p-email" placeholder="maria@email.com"/></div>
+            <div class="form-group"><label>Phone</label><input type="tel" id="p-phone" placeholder="(520) 000-0000"/></div>
+            <div class="pickup-info">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+              <div><strong>412 Elm Street, Tucson AZ 85701</strong><span>Mon–Fri 9am–6pm · Saturday 9am–4pm</span></div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Pickup Date</label><input type="date" id="p-date"/></div>
+              <div class="form-group">
+                <label>Pickup Time</label>
+                <select id="p-time">
+                  <option value="">Select a time...</option>
+                  <option>9:00 am</option><option>10:00 am</option><option>11:00 am</option>
+                  <option>12:00 pm</option><option>1:00 pm</option><option>2:00 pm</option>
+                  <option>3:00 pm</option><option>4:00 pm</option><option>5:00 pm</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn-gold full-width" id="step1-next">Continue to Payment →</button>
+        </div>
+
+        <!-- STEP 2: PAYMENT -->
+        <div class="checkout-step" id="step-2" style="display:none">
+          <h2>Payment</h2>
+
+          <div class="stripe-mock">
+            <div class="stripe-header">
+              <svg width="40" height="16" viewBox="0 0 60 25" fill="none"><path d="M27.5 8.5c0-1.5 1.2-2 2.8-2 2.5 0 5.5 0.8 8 2V2.5C35.5 1 32.5 0.5 29.3 0.5c-5.5 0-9.3 2.8-9.3 7.5 0 7.5 10.5 6.3 10.5 9.5 0 1.8-1.5 2.3-3.3 2.3-3 0-6.5-1.3-9.3-3v6.2c3 1.5 6 2 9.3 2 5.8 0 9.8-2.8 9.8-7.5C37 10 27.5 11.5 27.5 8.5z" fill="#6772e5"/><path d="M0 23.5h7V0.8H0V23.5z" fill="#6772e5"/><path d="M49.5 0.5c-5.5 0-8.8 2.5-8.8 7.3 0 6.8 9.8 6 9.8 9 0 1.5-1.3 2-3 2-2.8 0-5.8-1.3-8.5-3.3v6.5c2.5 1.3 5.5 2 8.5 2 5.8 0 9.5-2.8 9.5-7.5 0-7.3-9.8-6.3-9.8-9.3 0-1.3 1-1.8 2.5-1.8 2.3 0 5 1 7.3 2.3V2C54 0.8 51.8 0.5 49.5 0.5z" fill="#6772e5"/></svg>
+              <span>Secure payment powered by Stripe</span>
+              <div class="card-icons">
+                <span class="card-chip visa">VISA</span>
+                <span class="card-chip mc">MC</span>
+                <span class="card-chip amex">AMEX</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Card Number</label>
+              <div class="card-input-wrap">
+                <input type="text" id="card-num" placeholder="1234 5678 9012 3456" maxlength="19" class="card-field"/>
+                <svg class="card-type-icon" width="32" height="20" viewBox="0 0 32 20" fill="none"><rect width="32" height="20" rx="3" fill="#1a1a2e"/><rect x="0" y="7" width="32" height="6" fill="#2d2d44"/></svg>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group"><label>Expiry Date</label><input type="text" id="card-exp" placeholder="MM / YY" maxlength="7" class="card-field"/></div>
+              <div class="form-group">
+                <label>CVC
+                  <span class="cvc-info" title="3-digit code on back of card">?</span>
+                </label>
+                <input type="text" id="card-cvc" placeholder="•••" maxlength="4" class="card-field"/>
+              </div>
+            </div>
+            <div class="form-group"><label>Name on Card</label><input type="text" id="card-name" placeholder="Maria Delgado" class="card-field"/></div>
+
+            <div class="secure-note">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+              Your payment information is encrypted and never stored.
+            </div>
+          </div>
+
+          <div class="checkout-nav">
+            <button class="btn-outline-dark" id="step2-back">← Back</button>
+            <button class="btn-gold" id="step2-next">Review Order →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: CONFIRM -->
+        <div class="checkout-step" id="step-3" style="display:none">
+          <h2>Review your order</h2>
+          <div class="confirm-block" id="confirm-delivery-summary"></div>
+          <div class="confirm-block">
+            <h4>Payment</h4>
+            <p class="confirm-card">•••• •••• •••• <span id="confirm-card-last">—</span></p>
+          </div>
+          <div class="checkout-nav">
+            <button class="btn-outline-dark" id="step3-back">← Back</button>
+            <button class="btn-gold btn-place" id="place-order">Place Order →</button>
+          </div>
+        </div>
+
+        <!-- SUCCESS -->
+        <div class="checkout-step" id="step-success" style="display:none">
+          <div class="success-wrap">
+            <div class="success-check">✓</div>
+            <h2>Order confirmed!</h2>
+            <p>Thank you for your order. We've sent a confirmation to your email. Your flowers will be ready as requested.</p>
+            <p class="order-num">Order #PS-<span id="order-number"></span></p>
+            <a href="shop.html" class="btn-gold">Continue Shopping →</a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RIGHT: ORDER SUMMARY -->
+      <div class="checkout-right">
+        <div class="order-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-items" id="summary-items"></div>
+          <div class="summary-line"><span>Subtotal</span><span id="summary-subtotal">$0</span></div>
+          <div class="summary-line" id="delivery-line"><span>Delivery</span><span id="summary-delivery">$8</span></div>
+          <div class="summary-line total"><span>Total</span><span id="summary-total">$0</span></div>
+          <div class="promo-row">
+            <input type="text" id="promo-input" placeholder="Promo code"/>
+            <button id="promo-apply">Apply</button>
+          </div>
+          <p class="promo-msg" id="promo-msg"></p>
+        </div>
+        <div class="summary-img">
+          <img src="purple_flower_arrangements.jpg" alt="Petal and Stem florals"/>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="Flowers_3.js"></script>
+  <script src="checkout.js"></script>
+</body>
+</html>
